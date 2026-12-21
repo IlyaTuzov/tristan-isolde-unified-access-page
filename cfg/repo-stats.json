@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:04:30Z",
+  "generated_at": "2026-12-21T16:29:29Z",
   "source": "GitHub REST API + GitLab REST API (pre-computed)",
   "repos": {
     "github.com/absint/compcert": {
@@ -322,8 +322,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-10T08:24:44Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:03:27Z",
-      "etag": "\"fe19e737ad19c68d0929c7106c4fb8dc0604c1e3feb6f89c1b20bfb50e4310eb\""
+      "fetched_at": "2026-12-21T16:29:26Z",
+      "etag": "\"5c451b29f4a923446c46a59ff77ac8cadaa69ea4cae0bba30708d1a38c74e8c4\""
     },
     "github.com/edge-group-polito/pca": {
       "repo": "github.com/edge-group-polito/PCA",
@@ -911,15 +911,15 @@
       "default_branch": "master",
       "pushed_at": "2026-11-23T16:51:54Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:03:03Z",
-      "etag": "\"f1005a7770de9082f562d8d0eb713d6cc6f0f82bc3599c32a5dba31d8d73315a\""
+      "fetched_at": "2026-12-21T16:29:22Z",
+      "etag": "\"067832c987410beeb17d259881f9d10668982b793528278c51d4a1a283effd51\""
     },
     "github.com/openhwfoundation/cv-hpdcache": {
       "repo": "github.com/openhwfoundation/cv-hpdcache",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cv-hpdcache",
-      "stars": 124,
+      "stars": 125,
       "forks": 63,
       "watchers": 13,
       "open_issues": 17,
@@ -930,27 +930,27 @@
       "default_branch": "master",
       "pushed_at": "2026-12-09T09:56:49Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:03:17Z",
-      "etag": "\"67f1aece0d8b649d521827d211fc997fadf7dea4b90a8d23e7c8afe48b73723b\""
+      "fetched_at": "2026-12-21T16:29:24Z",
+      "etag": "\"3686f05413f4ad047eb03a88ab1c1984a7c1e57d6ac3bb3e1b4569bb0bfa570f\""
     },
     "github.com/openhwfoundation/cva6": {
       "repo": "github.com/openhwfoundation/cva6",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cva6",
-      "stars": 3247,
-      "forks": 1084,
+      "stars": 3261,
+      "forks": 1091,
       "watchers": 90,
-      "open_issues": 286,
-      "commits": 8247,
-      "contributors": 266,
+      "open_issues": 317,
+      "commits": 8290,
+      "contributors": 269,
       "language": "Assembly",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T22:08:48Z",
+      "pushed_at": "2026-12-18T18:34:21Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:02:35Z",
-      "etag": "\"623e4ead85dd6f507b12ba87d9bd1e8fad31b312d063366c325cb1332f08fbcb\""
+      "fetched_at": "2026-12-21T16:29:13Z",
+      "etag": "\"6af3ef5208716675e3c5de93f770946cf1842b216957daf76482fb394c09da44\""
     },
     "github.com/openhwfoundation/cva6-dcls": {
       "repo": "github.com/openhwfoundation/cva6-dcls",
@@ -968,15 +968,15 @@
       "default_branch": "main",
       "pushed_at": "2026-06-03T12:48:19Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:02:37Z",
-      "etag": "\"2c0fd425b422e4cbeca3933895774962a63c0c1588bdc84cacffc148aac9d529\""
+      "fetched_at": "2026-12-21T16:29:16Z",
+      "etag": "\"b31c5e06bf575a411aaa048b7a1623473f452c5e8616b642f234974d42f410d2\""
     },
     "github.com/openhwfoundation/cve2": {
       "repo": "github.com/openhwfoundation/cve2",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cve2",
-      "stars": 76,
+      "stars": 77,
       "forks": 50,
       "watchers": 7,
       "open_issues": 176,
@@ -987,8 +987,8 @@
       "default_branch": "main",
       "pushed_at": "2026-12-07T02:03:42Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:02:56Z",
-      "etag": "\"321575b856df391d124f16a6379c299c7c5796e72bc807b0aab3b89128c7ce5e\""
+      "fetched_at": "2026-12-21T16:29:19Z",
+      "etag": "\"a02e18280a827e7915d82ef405081e4510ab91c237f1baece38b15f25dfec69b\""
     },
     "github.com/openhwfoundation/meta-cva6-yocto": {
       "repo": "github.com/openhwfoundation/meta-cva6-yocto",
@@ -1006,8 +1006,8 @@
       "default_branch": "main",
       "pushed_at": "2026-01-26T11:47:10Z",
       "archived": false,
-      "fetched_at": "2026-12-15T03:03:49Z",
-      "etag": "\"2fe2fcc95f81c1d7c5a8a711e09e9ff4c4c86ab0252138c07631a16096e2a8ba\""
+      "fetched_at": "2026-12-21T16:29:29Z",
+      "etag": "\"763d6267f9b4c405ea3cdb170c74135ef68fc2f56b9ba3fa6c75367b32fee4a3\""
     },
     "github.com/pulp-platform/ara": {
       "repo": "github.com/pulp-platform/ara",
